@@ -1,1 +1,1 @@
-[[Home]] - [[Dependencies]] - [[Running the game]]
+[[Home]] - [[Dependencies]] - [[Running the game]] - [[To contribute]]
